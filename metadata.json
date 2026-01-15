@@ -1,0 +1,8 @@
+{
+  "name": "Local Elicit Academic Station",
+  "description": "A high-performance academic research platform with local and cloud AI analysis, paper management, and writing assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
